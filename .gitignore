@@ -1,0 +1,7 @@
+state/
+drafts/
+logs/
+docs/*
+!docs/README.md
+__pycache__/
+.DS_Store

@@ -1,0 +1,12 @@
+{
+  "db_path": "~/Library/Group Containers/group.net.whatsapp.WhatsApp.shared/ChatStorage.sqlite",
+  "client_mode": "all",
+  "include": [],
+  "exclude": [],
+  "lookback_hours": 48,
+  "history_messages": 40,
+  "similar_results": 5,
+  "phone_overrides": {},
+  "send_delay_seconds": 2.5,
+  "verify_timeout_seconds": 20
+}
